@@ -4,11 +4,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=hyatmyat4&label=Profile%20views&color=0e75b6&style=flat" alt="hyatmyat4" /> </p>
 
-<p align="left"> <a href="https://twitter.com/myathyat" target="blank"><img src="https://img.shields.io/twitter/follow/myathyat?logo=twitter&style=for-the-badge" alt="myathyat" /></a> </p>
-
 - 🌱 I’m currently learning **Go**
 
-- 👨‍💻 All of my projects are available at [https://github.com/HyatMyat4?tab=repositories](https://github.com/HyatMyat4?tab=repositories)
+- 👨‍💻 All of my projects are available at [https://github.com/moekyawaung-coder?tab=repositories](https://github.com/moekyawaung-coder?tab=repositories)
 
 - 💬 Ask me about FullStack SoftwareEngineer **React , Next js ,  Tauri**
 
@@ -38,5 +36,3 @@
 [![Harlok's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=HyatMyat4&layout=compact&theme=radical)](https://github.com/HyatMyat4/HyatMyat4)
 
  
-
-
